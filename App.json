@@ -20,7 +20,7 @@
     },
     {
       "name": "RWA",
-      "url": "https://rwafree.netlify.app/",
+      "url": "https://hackerrwa.vercel.app/",
       "image": "https://i.ibb.co/FL8ghSWJ/ic-launcher.jpg",
       "enabled": true
     },
@@ -70,7 +70,7 @@
       "name": "Rg vikramjeet",
       "url": "https://rankersgurukul.com/",
       "image": "https://i.ibb.co/5h9kdYXH/download-1.png",
-      "enabled": true
+      "enabled": false
     }
   ]
 }
